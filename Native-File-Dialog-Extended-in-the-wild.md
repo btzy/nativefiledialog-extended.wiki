@@ -6,7 +6,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
 | [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source reimplementation of Dead Frontier 2  |
 | [OpenSiv3D](https://github.com/Siv3D/OpenSiv3D)  | | | ✔️ | | | Creative coding framework  |
-| [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | Soundboard  |
-| [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GUI framework  |
-| [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | Universal Scene Description (USD) library  |
-| [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | Code profiler  |
+| [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | | Soundboard  |
+| [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | | GUI framework  |
+| [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | SDL2  | Universal Scene Description (USD) library  |
+| [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
