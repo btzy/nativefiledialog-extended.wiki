@@ -3,7 +3,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | Project  | Windows  | MacOS  | Linux (GTK)  | Linux (Portal)  | Frameworks  | Description  |
 | --- | :-: | :-: | :-: | :-: | --- | --- |
 | [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | ✔️ | | ImGui  | Nintendo 64 low-level emulator  |
-| [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Featureful hex editor  |
+| [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Featureful hex editor  |
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
 | [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source reimplementation of Dead Frontier 2  |
 | [OpenSiv3D](https://github.com/Siv3D/OpenSiv3D)  | | | ✔️ | | GLFW  | Creative coding framework  |
