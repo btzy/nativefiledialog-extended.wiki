@@ -2,7 +2,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 
 | Project  | Windows  | MacOS  | Linux (GTK)  | Linux (Portal)  | Frameworks  | Description  |
 | --- | :-: | :-: | :-: | :-: | --- | --- |
-| [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | ✔️ | | ImGui  | Nintendo 64 low-level emulator  |
+| [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | | ✔️ | ImGui  | Nintendo 64 low-level emulator  |
 | [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Featureful hex editor  |
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
 | [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source reimplementation of Dead Frontier 2  |
@@ -11,3 +11,4 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GLFW  | GUI framework  |
 | [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | SDL2  | Universal Scene Description (USD) library  |
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
+| [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
