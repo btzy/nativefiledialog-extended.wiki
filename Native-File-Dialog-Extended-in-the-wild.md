@@ -11,7 +11,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | | Soundboard  |
 | [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GLFW  | GUI framework  |
 | [Metaforce](https://github.com/AxioDL/metaforce)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Native reimplementation of Metroid Prime  |
-| [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)  | ✔️ | ✔️ | | ✔️ | SDL2  | Fluid simulation library  |
+| [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Fluid simulation library  |
 | [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | SDL2  | Universal Scene Description (USD) library  |
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
 | [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
