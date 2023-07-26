@@ -14,6 +14,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [OpenSiv3D](https://github.com/Siv3D/OpenSiv3D)  | | | ✔️ | | GLFW  | Creative coding framework  |
 | [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | | Soundboard  |
 | [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)  | ✔️ | | | ✔️ | ImGui, GLFW  | Fluid simulation library  |
+| [STMViewer](https://github.com/klonyyy/STMViewer)  | ✔️ | | ✔️ | | ImGui  | Debugger for STM32 microcontrollers  |
 | [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | SDL2  | Universal Scene Description (USD) library  |
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
 | [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
