@@ -8,6 +8,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [glscopeclient](https://github.com/glscopeclient/scopehal-apps)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Signal analysis tool for oscilloscopes and logic analyzers  |
 | [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Featureful hex editor  |
 | [ImPlay](https://github.com/tsl0922/ImPlay)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Desktop media player  |
+| [ImRAD](https://github.com/tpecholt/imrad)  | ✔️ | | ✔️ | | ImGui, GLFW  | GUI builder for ImGui  |
 | [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GLFW  | GUI framework  |
 | [Metaforce](https://github.com/AxioDL/metaforce)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Native reimplementation of Metroid Prime  |
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
@@ -21,3 +22,4 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [tlRender](https://github.com/darbyjohnston/tlRender)  | ✔️ | ✔️ | ✔️ | | GLFW  | Library for building playback and review applications for visual effects, film, and animation  |
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
 | [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
+| [Xpano](https://github.com/krupkat/xpano)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Panorama stitching tool  |
