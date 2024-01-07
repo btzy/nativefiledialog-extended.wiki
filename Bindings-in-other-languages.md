@@ -5,3 +5,4 @@ This page lists known bindings in other programming languages.  Please report is
 | Rust  | [nfde-rs](https://github.com/btzy/nfde-rs)  |
 | Java/Kotlin  | [Native File Dialog Java](https://github.com/WonderzGmbH/nativefiledialog-java)  |
 | Java  | [LWJGL - Lightweight Java Game Library 3](https://github.com/LWJGL/lwjgl3)  |
+| C#  | [NativeFileDialog.Extended](https://github.com/TheAirBlow/NativeFileDialog.Extended)  |
