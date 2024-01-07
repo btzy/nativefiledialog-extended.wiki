@@ -6,9 +6,12 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Bass Studio](https://github.com/nidefawl/bass-studio)  | | | ✔️ | | GLFW  | Digital audio workstation  |
 | [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | | ✔️ | ImGui  | Nintendo 64 low-level emulator  |
 | [glscopeclient](https://github.com/glscopeclient/scopehal-apps)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Signal analysis tool for oscilloscopes and logic analyzers  |
+| [Hades](https://github.com/hades-emu/Hades)  | ✔️ | ✔️ | ✔️ | | SDL2, OpenGL  | Nintendo Game Boy Advance emulator  |
+| [ImFrame](https://github.com/JamesBoer/ImFrame)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Windowing and graphical framework for ImGui  |
 | [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Featureful hex editor  |
 | [ImPlay](https://github.com/tsl0922/ImPlay)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Desktop media player  |
 | [ImRAD](https://github.com/tpecholt/imrad)  | ✔️ | | ✔️ | | ImGui, GLFW  | GUI builder for ImGui  |
+| [Librelancer](https://github.com/Librelancer/Librelancer)  | ✔️ | | ✔️ | | SDL2  | Open-source reimplementation of Freelancer  |
 | [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GLFW  | GUI framework  |
 | [Metaforce](https://github.com/AxioDL/metaforce)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Native reimplementation of Metroid Prime  |
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
