@@ -3,21 +3,29 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | Project  | Windows  | MacOS  | Linux (GTK)  | Linux (Portal)  | Frameworks  | Description  |
 | --- | :-: | :-: | :-: | :-: | --- | --- |
 | [Amalgam Engine](https://github.com/Net5F/AmalgamEngine)  | ✔️ | ✔️ | ✔️ | | SDL2  | Engine for creating virtual worlds  |
+| [ANARI Viewer](https://github.com/KhronosGroup/ANARI-SDK)  | ✔️ | ✔️ | ✔️ | | ImGui, glad  | Example viewer for the ANARI SDK  |
 | [Bass Studio](https://github.com/nidefawl/bass-studio)  | | | ✔️ | | GLFW  | Digital audio workstation  |
 | [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | | ✔️ | ImGui  | Nintendo 64 low-level emulator  |
+| [Gearboy](https://github.com/drhelius/Gearboy)  | ✔️ | ✔️ | ✔️ | | ImGui  | Game Boy / Game Boy Color emulator  |
+| [Gearsystem](https://github.com/drhelius/Gearsystem)  | ✔️ | ✔️ | ✔️ | | ImGui  | Sega Master System / Game Gear / SG-1000 emulator  |
 | [glscopeclient](https://github.com/glscopeclient/scopehal-apps)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Signal analysis tool for oscilloscopes and logic analyzers  |
 | [Hades](https://github.com/hades-emu/Hades)  | ✔️ | ✔️ | ✔️ | | SDL2, OpenGL  | Nintendo Game Boy Advance emulator  |
 | [ImFrame](https://github.com/JamesBoer/ImFrame)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Windowing and graphical framework for ImGui  |
 | [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Featureful hex editor  |
 | [ImPlay](https://github.com/tsl0922/ImPlay)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Desktop media player  |
+| [ImPlot Demos](https://github.com/epezent/implot_demos)  | ✔️ | | | | ImGui, glad  | Demo applications for ImPlot (a graph plotting library)  |
 | [ImRAD](https://github.com/tpecholt/imrad)  | ✔️ | | ✔️ | | ImGui, GLFW  | GUI builder for ImGui  |
-| [Librelancer](https://github.com/Librelancer/Librelancer)  | ✔️ | | ✔️ | | SDL2  | Open-source reimplementation of Freelancer  |
+| [Librelancer](https://github.com/Librelancer/Librelancer)  | ✔️ | | ✔️ | | SDL2  | Open-source reimplementation of _Freelancer_  |
 | [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GLFW  | GUI framework  |
-| [Metaforce](https://github.com/AxioDL/metaforce)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Native reimplementation of Metroid Prime  |
+| [Metaforce](https://github.com/AxioDL/metaforce)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Native reimplementation of _Metroid Prime_  |
+| [Naev](https://github.com/naev/naev)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source 2D space trading and combat game  |
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
-| [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source reimplementation of Dead Frontier 2  |
+| [OpenJKDF2](https://github.com/shinyquagsire23/OpenJKDF2)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source reimplementation of _Dead Frontier 2_  |
 | [OpenSiv3D](https://github.com/Siv3D/OpenSiv3D)  | | | ✔️ | | GLFW  | Creative coding framework  |
 | [Oxylus Engine](https://github.com/Hatrickek/OxylusEngine)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Vulkan-based game/render engine  |
+| [RealBloom](https://github.com/bean-mhm/realbloom)  | ✔️ | | | | ImGui, GLFW  | Bloom simulation tool  |
+| [RT64](https://github.com/rt64/rt64)  | ✔️ | | ✔️ | |   | Nintendo 64 graphics renderer  |
+| [SLK_img2pixel](https://github.com/Captain4LK/SoftLK-tools)  | ✔️ | | | |   | Tool for transforming images into pixel art  |
 | [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | | Soundboard  |
 | [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)  | ✔️ | | | ✔️ | ImGui, GLFW  | Fluid simulation library  |
 | [STMViewer](https://github.com/klonyyy/STMViewer)  | ✔️ | | ✔️ | | ImGui  | Debugger for STM32 microcontrollers  |
@@ -26,3 +34,4 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
 | [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
 | [Xpano](https://github.com/krupkat/xpano)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Panorama stitching tool  |
+| [Zelda 64: Recompiled](https://github.com/Mr-Wiseguy/Zelda64Recomp)  | ✔️ | | ✔️ | |   | Port of _The Legend of Zelda: Majora's Mask_  |
