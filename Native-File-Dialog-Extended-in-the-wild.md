@@ -35,3 +35,4 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
 | [Xpano](https://github.com/krupkat/xpano)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Panorama stitching tool  |
 | [Zelda 64: Recompiled](https://github.com/Mr-Wiseguy/Zelda64Recomp)  | ✔️ | | ✔️ | |   | Port of _The Legend of Zelda: Majora's Mask_  |
+| [ZQuest Classic](https://github.com/ZQuestClassic/ZQuestClassic)  | ✔️ | ✔️ | ✔️ | | Allegro  | Retro Adventure Game Engine  |
