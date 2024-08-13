@@ -11,7 +11,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [glscopeclient](https://github.com/glscopeclient/scopehal-apps)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Signal analysis tool for oscilloscopes and logic analyzers  |
 | [Hades](https://github.com/hades-emu/Hades)  | ✔️ | ✔️ | ✔️ | | SDL2, OpenGL  | Nintendo Game Boy Advance emulator  |
 | [ImFrame](https://github.com/JamesBoer/ImFrame)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Windowing and graphical framework for ImGui  |
-| [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Featureful hex editor  |
+| [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | ✔️ | ✔️ | ImGui, GLFW  | Featureful hex editor  |
 | [ImPlay](https://github.com/tsl0922/ImPlay)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Desktop media player  |
 | [ImPlot Demos](https://github.com/epezent/implot_demos)  | ✔️ | | | | ImGui, glad  | Demo applications for ImPlot (a graph plotting library)  |
 | [ImRAD](https://github.com/tpecholt/imrad)  | ✔️ | | ✔️ | | ImGui, GLFW  | GUI builder for ImGui  |
