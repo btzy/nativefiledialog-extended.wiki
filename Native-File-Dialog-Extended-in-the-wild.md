@@ -2,13 +2,16 @@ This page lists known popular projects that depend on NFDe, which might give an 
 
 | Project  | Windows  | MacOS  | Linux (GTK)  | Linux (Portal)  | Frameworks  | Description  |
 | --- | :-: | :-: | :-: | :-: | --- | --- |
+| [Alchemy Viewer](https://github.com/AlchemyViewer/Alchemy)  | | | | ✔️ | SDL2  | Third-party viewer for _Second Life_  |
 | [Amalgam Engine](https://github.com/Net5F/AmalgamEngine)  | ✔️ | ✔️ | ✔️ | | SDL2  | Engine for creating virtual worlds  |
 | [ANARI Viewer](https://github.com/KhronosGroup/ANARI-SDK)  | ✔️ | ✔️ | ✔️ | | ImGui, glad  | Example viewer for the ANARI SDK  |
 | [Bass Studio](https://github.com/nidefawl/bass-studio)  | | | ✔️ | | GLFW  | Digital audio workstation  |
+| [Circuit Artist](https://github.com/lets-all-be-stupid-forever/circuit-artist)  | ✔️ | ✔️ | ✔️ | | raylib  | Digital circuit drawing and simulation game  |
 | [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | | ✔️ | ImGui  | Nintendo 64 low-level emulator  |
 | [Gearboy](https://github.com/drhelius/Gearboy)  | ✔️ | ✔️ | ✔️ | | ImGui  | Game Boy / Game Boy Color emulator  |
 | [Gearsystem](https://github.com/drhelius/Gearsystem)  | ✔️ | ✔️ | ✔️ | | ImGui  | Sega Master System / Game Gear / SG-1000 emulator  |
 | [glscopeclient](https://github.com/glscopeclient/scopehal-apps)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Signal analysis tool for oscilloscopes and logic analyzers  |
+| [Goxel](https://github.com/guillaumechereau/goxel)  | ✔️ | ✔️ | ✔️ | ✔️ | ImGui, GLFW  | Voxel editor  |
 | [Hades](https://github.com/hades-emu/Hades)  | ✔️ | ✔️ | ✔️ | | SDL2, OpenGL  | Nintendo Game Boy Advance emulator  |
 | [ImFrame](https://github.com/JamesBoer/ImFrame)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Windowing and graphical framework for ImGui  |
 | [ImHex](https://github.com/WerWolv/ImHex)  | ✔️ | ✔️ | ✔️ | ✔️ | ImGui, GLFW  | Featureful hex editor  |
@@ -25,10 +28,11 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Oxylus Engine](https://github.com/Hatrickek/OxylusEngine)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Vulkan-based game/render engine  |
 | [RealBloom](https://github.com/bean-mhm/realbloom)  | ✔️ | | | | ImGui, GLFW  | Bloom simulation tool  |
 | [RT64](https://github.com/rt64/rt64)  | ✔️ | | ✔️ | |   | Nintendo 64 graphics renderer  |
+| [Second Life Viewer](https://github.com/secondlife/viewer)  | | | ✔️ | ✔️ | SDL2  | Official viewer for _Second Life_  |
 | [SLK_img2pixel](https://github.com/Captain4LK/SoftLK-tools)  | ✔️ | | | |   | Tool for transforming images into pixel art  |
 | [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | | Soundboard  |
 | [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)  | ✔️ | | | ✔️ | ImGui, GLFW  | Fluid simulation library  |
-| [STMViewer](https://github.com/klonyyy/STMViewer)  | ✔️ | | ✔️ | | ImGui  | Debugger for STM32 microcontrollers  |
+| [MCUViewer](https://github.com/klonyyy/MCUViewer)  | ✔️ | | ✔️ | | ImGui  | Debugger for STM32 microcontrollers  |
 | [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | SDL2  | Universal Scene Description (USD) library  |
 | [tlRender](https://github.com/darbyjohnston/tlRender)  | ✔️ | ✔️ | ✔️ | | GLFW  | Library for building playback and review applications for visual effects, film, and animation  |
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
