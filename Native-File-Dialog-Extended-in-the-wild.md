@@ -8,6 +8,7 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [Bass Studio](https://github.com/nidefawl/bass-studio)  | | | ✔️ | | GLFW  | Digital audio workstation  |
 | [Circuit Artist](https://github.com/lets-all-be-stupid-forever/circuit-artist)  | ✔️ | ✔️ | ✔️ | | raylib  | Digital circuit drawing and simulation game  |
 | [dgb-n64](https://github.com/Dillonb/n64)  | ✔️ | | | ✔️ | ImGui  | Nintendo 64 low-level emulator  |
+| [Dora SSR](https://github.com/IppClub/Dora-SSR)  | ✔️ | ✔️ | | ✔️ |   | Game engine  |
 | [Gearboy](https://github.com/drhelius/Gearboy)  | ✔️ | ✔️ | ✔️ | | ImGui  | Game Boy / Game Boy Color emulator  |
 | [Gearsystem](https://github.com/drhelius/Gearsystem)  | ✔️ | ✔️ | ✔️ | | ImGui  | Sega Master System / Game Gear / SG-1000 emulator  |
 | [glscopeclient](https://github.com/glscopeclient/scopehal-apps)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Signal analysis tool for oscilloscopes and logic analyzers  |
