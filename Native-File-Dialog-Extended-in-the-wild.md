@@ -19,8 +19,11 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [ImPlay](https://github.com/tsl0922/ImPlay)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Desktop media player  |
 | [ImPlot Demos](https://github.com/epezent/implot_demos)  | ✔️ | | | | ImGui, glad  | Demo applications for ImPlot (a graph plotting library)  |
 | [ImRAD](https://github.com/tpecholt/imrad)  | ✔️ | | ✔️ | | ImGui, GLFW  | GUI builder for ImGui  |
+| [Kolosal AI](https://github.com/KolosalAI/Kolosal)  | ✔️ | ✔️ | ✔️ | | ImGui  | Tool to simplify training and inference of large language models  |
 | [Librelancer](https://github.com/Librelancer/Librelancer)  | ✔️ | | ✔️ | | SDL2  | Open-source reimplementation of _Freelancer_  |
 | [mahi-gui](https://github.com/mahilab/mahi-gui)  | ✔️ | ✔️ | ✔️ | | GLFW  | GUI framework  |
+| [Marathon Recompiled](https://github.com/sonicnext-dev/MarathonRecomp)  | ✔️ | ✔️ | ✔️ | | ImGui, SDL2  | PC port of Xbox 360 version of _Sonic the Hedgehog_  |
+| [MCUViewer](https://github.com/klonyyy/MCUViewer)  | ✔️ | | ✔️ | | ImGui  | Debugger for STM32 microcontrollers  |
 | [Metaforce](https://github.com/AxioDL/metaforce)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Native reimplementation of _Metroid Prime_  |
 | [Naev](https://github.com/naev/naev)  | ✔️ | ✔️ | ✔️ | | SDL2  | Open-source 2D space trading and combat game  |
 | [Nodable](https://github.com/berdal84/Nodable)  | ✔️ | ✔️ | | ✔️ | ImGui  | Hybrid textual and nodal source code editor  |
@@ -33,10 +36,12 @@ This page lists known popular projects that depend on NFDe, which might give an 
 | [SLK_img2pixel](https://github.com/Captain4LK/SoftLK-tools)  | ✔️ | | | |   | Tool for transforming images into pixel art  |
 | [Soundux](https://github.com/Soundux/Soundux)  | ✔️ | | ✔️ | | | Soundboard  |
 | [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)  | ✔️ | | | ✔️ | ImGui, GLFW  | Fluid simulation library  |
-| [MCUViewer](https://github.com/klonyyy/MCUViewer)  | ✔️ | | ✔️ | | ImGui  | Debugger for STM32 microcontrollers  |
+| [SubChat](https://github.com/Kam1k4dze/SubChat)  | ✔️ | ✔️ | ✔️ | | ImGui, GLFW  | Tool for generating YouTube subtitles from chat logs  |
+| [tev](https://github.com/Tom94/tev)  | ✔️ | ✔️ | | ✔️ | NanoGUI  | High dynamic range (HDR) image viewer  |
 | [TinyUSDZ](https://github.com/syoyo/tinyusdz)  | ✔️ | ✔️ | ✔️ | | SDL2  | Universal Scene Description (USD) library  |
 | [tlRender](https://github.com/darbyjohnston/tlRender)  | ✔️ | ✔️ | ✔️ | | GLFW  | Library for building playback and review applications for visual effects, film, and animation  |
 | [Tracy Profiler](https://github.com/wolfpld/tracy)  | ✔️ | ✔️ | | ✔️ | ImGui, GLFW  | Code profiler  |
+| [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp)  | ✔️ | ✔️ | ✔️ | | ImGui, SDL2  | PC port of Xbox 360 version of _Sonic Unleashed_  |
 | [Vita3K](https://github.com/Vita3K/Vita3K)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | PlayStation Vita emulator  |
 | [Xpano](https://github.com/krupkat/xpano)  | ✔️ | ✔️ | | ✔️ | ImGui, SDL2  | Panorama stitching tool  |
 | [Zelda 64: Recompiled](https://github.com/Mr-Wiseguy/Zelda64Recomp)  | ✔️ | | ✔️ | |   | Port of _The Legend of Zelda: Majora's Mask_  |
